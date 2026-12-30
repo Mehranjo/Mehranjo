@@ -1,3 +1,7 @@
+[![Mehran Johargir · Fintech analytics and payment reliability](https://raw.githubusercontent.com/Mehranjo/mehranjo.github.io/main/banner.svg)](https://mehranjo.github.io/)
+
+[Portfolio](https://mehranjo.github.io/) · [Bank reliability demo](https://mehranjo.github.io/bank.html) · [API health demo](https://mehranjo.github.io/api.html)
+
 # Mehran Johargir
 
 **Fintech product management · Payment reliability · Data analytics**
