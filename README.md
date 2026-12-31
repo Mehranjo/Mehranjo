@@ -1,5 +1,10 @@
 [![Mehran Johargir · Fintech analytics and payment reliability](https://raw.githubusercontent.com/Mehranjo/mehranjo.github.io/main/banner.svg)](https://mehranjo.github.io/)
 
+## Featured project · Payment Intelligence
+
+Which payments need reconciliation first? I simulated one million attempts across four providers to separate settlement uncertainty, declines and missing traffic. [Explore the dashboard](https://mehranjo.github.io/payment-intelligence/) · [Read the code and analysis](https://github.com/Mehranjo/payment-intelligence)
+
+
 [Portfolio](https://mehranjo.github.io/) · [Bank reliability demo](https://mehranjo.github.io/bank.html) · [API health demo](https://mehranjo.github.io/api.html)
 
 # Mehran Johargir
